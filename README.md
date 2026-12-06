@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **06.12.2026 (Studio naklejek i CutContour online — nowe ceny):** 5 darmowych plików miesięcznie (zamiast 2 dziennie), subskrypcja bez limitu 69 zł netto / 30 dni (było 99 zł) i nowa subskrypcja roczna 590 zł netto (ok. 49 zł miesięcznie). Na stronach Studia i CutContour nowa sekcja „Dlaczego od nas” z porównaniem do innych sposobów przygotowania pliku do cięcia.
 - **06.12.2026 (Płatność online — metody):** na stronach, w rejestracji, w panelu sklepu i w Studiu naklejek ta sama lista metod płatności online: karta, BLIK, PayPal, Google Pay i Apple Pay.
 - **06.12.2026 (Licencja — płatność online albo proforma):** przy zamówieniu planu, dodatkowego miejsca i dodatków w zakładce Licencja sklep wybiera „Zapłać online” (karta, BLIK, PayPal, Google Pay, Apple Pay — od razu do płatności, licencja zmienia się po wpłacie) albo „Proforma — przelew”. Działa też w panelu otwieranym w IdoSell i Shoperze. Dane do faktury mają teraz osobne pola: ulica i numer, kod pocztowy, miasto — wcześniej zapisane adresy rozdzielają się same. Tak samo przy rejestracji z opcją „Zapłać od razu”: osobne pola na ulicę, kod pocztowy i miasto.
 - **06.12.2026 (Studio naklejek — dane do faktury):** w panelu Studia i w narzędziu CutContour online osobne pola na ulicę, kod pocztowy i miasto (obok kraju); na fakturze adres w dwóch liniach.
