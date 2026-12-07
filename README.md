@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **07.12.2026 (Projekty i zlecenia razem):** „Zatwierdź” w Projektach klientów od razu tworzy zlecenie dla drukarni: wybierasz zleceniodawcę (może być domyślny), dopisujesz uwagi i w razie potrzeby podmieniasz plik. Statusy projektu i zlecenia są wspólne. Doszła zmiana wielu zleceń naraz, a opcjonalnie status „Wysłane” na podstawie zamówień z Apilo, Base i innych podłączonych systemów oraz automatyczne zlecenia z zamówień produktów ze Studia.
 - **07.12.2026 (Zlecenia zewnętrzne — usuwanie starych plików):** w Ustawieniach zleceń można włączyć usuwanie załączników po wybranej liczbie dni od dodania. Znikają same pliki: zlecenie, linki, uwagi i raport m² zostają, a w historii widać, co usunięto. Pliki zleceń z pierwszym statusem zostają. Domyślnie wyłączone.
 - **07.12.2026 (Zlecenia zewnętrzne — klikalne linki):** linki do plików (WeTransfer, Dysk Google i inne) w zleceniu otwierasz jednym kliknięciem — w tabeli, w formularzu zlecenia i w panelu zleceniodawcy.
 - **07.12.2026 (Zlecenia zewnętrzne — dodatek do licencji):** moduł do przyjmowania zleceń od agencji i innych drukarni (pozycje, terminy, statusy, pliki, raport m²) można teraz dokupić samodzielnie w zakładce Licencja: 49 zł netto / mies. z 1 panelem zleceniodawcy (link z hasłem), każdy kolejny panel 9,99 zł netto / mies. Zamówisz go razem z planem albo w trakcie licencji. W okresie próbnym włączysz go za darmo.
