@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **08.12.2026 (bezpieczeństwo):** adresy, które szukają na serwerze plików z hasłami i luk, są blokowane automatycznie; kreator w sklepach działa przy tym bez zmian. Zaktualizowane biblioteki.
 - **08.12.2026 (Zlecenia — uwagi drukarni i zamówienia po opłaceniu):** uwagi drukarni widać od razu na liście zleceń, w kafelkach i w tabeli, także w panelu zleceniodawcy, a nowe mają znacznik „NOWE” i własny filtr. Zamówione gotowe produkty trafiają do zleceń dopiero po opłaceniu, z materiałem ustawionym według kodu produktu. Materiał zmienisz też dla wielu zleceń naraz.
 - **07.12.2026 (Projekty i zlecenia razem):** „Zatwierdź” w Projektach klientów od razu tworzy zlecenie dla drukarni: wybierasz zleceniodawcę (może być domyślny), dopisujesz uwagi i w razie potrzeby podmieniasz plik. Statusy projektu i zlecenia są wspólne. Doszła zmiana wielu zleceń naraz, a opcjonalnie status „Wysłane” na podstawie zamówień z Apilo, Base i innych podłączonych systemów oraz automatyczne zlecenia z zamówień produktów ze Studia.
 - **07.12.2026 (Zlecenia zewnętrzne — usuwanie starych plików):** w Ustawieniach zleceń można włączyć usuwanie załączników po wybranej liczbie dni od dodania. Znikają same pliki: zlecenie, linki, uwagi i raport m² zostają, a w historii widać, co usunięto. Pliki zleceń z pierwszym statusem zostają. Domyślnie wyłączone.
