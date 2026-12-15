@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **15.12.2026 (strona — podstrony dodatków):** nowe strony po polsku i angielsku: [Dodatki](https://kreatorproduktow.pl/dodatki/) z cenami, [Zlecenia zewnętrzne](https://kreatorproduktow.pl/zlecenia-zewnetrzne/) z opisem kampanii i raportu m² oraz [White label](https://kreatorproduktow.pl/white-label/). W menu „Rozwiązania” jest kolumna „Dodatki”.
 - **15.12.2026 (Zlecenia — kampanie i instrukcja):** zlecenia jednego zleceniodawcy można zebrać w kampanię, czyli teczkę na większą akcję, osobno od zwykłych zleceń. Kampanie są w panelu drukarni i w panelu zleceniodawcy. W obu panelach jest też nowa zakładka „Instrukcja”, która krok po kroku opisuje pracę ze zleceniami i kampaniami.
 - **15.12.2026 (Zlecenia zewnętrzne — cena):** moduł kosztuje teraz 89 zł netto / mies. (wcześniej 49 zł) z 1 panelem zleceniodawcy, a każdy kolejny panel bez zmian 9,99 zł netto / mies. To dodatek do planu Standard albo Premium, w okresie próbnym za darmo.
 - **14.12.2026 (Duplikowanie zleceń):** w otwartym zleceniu zewnętrznym są przyciski „Duplikuj z załącznikami” i „Duplikuj bez załączników”. Otwierają nowe zlecenie z danymi starego (zamówienie, zleceniodawca, uwagi, linki, pozycje), które można poprawić przed zapisem. Status, termin, „pilne”, znaczniki „wydrukowano”, uwagi drukarni i list przewozowy zaczynają się od nowa, a stare zlecenie zostaje bez zmian.
