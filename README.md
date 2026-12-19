@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **19.12.2026 (IdoSell — wygasły certyfikat sklepu):** gdy certyfikat SSL sklepu wygaśnie, numery zamówień dalej dopisują się do projektów. Kreator łączy się wtedy z IdoSell bezpiecznym adresem zapasowym.
 - **18.12.2026 (Szablony — zdjęcia z karty towaru):** zdjęcia kolorów nie trzeba już wgrywać z dysku. Panel pobiera je z kart towarów w IdoSell: pierwsze zdjęcie każdego koloru jednym przyciskiem albo wybrane z miniaturek. Podgląd po prawej zjeżdża razem ze stroną.
 - **18.12.2026 (Szablony — kolory jako osobne produkty):** gdy w IdoSell każdy kolor jest osobnym produktem połączonym w grupę, wystarczy jeden szablon: po wpisaniu numeru dowolnego produktu panel pobiera całą grupę, każdy kolor dostaje swoje zdjęcie, a szablon sam przypisuje się do wszystkich produktów z grupy.
 - **17.12.2026 (Zlecenia — zużycie materiału):** drukarnia wpisuje przy pozycjach, ile materiału zużyła: m² albo wymiar kawałka (np. 320x1000 cm), a przy materiałach z rolki metry bieżące (projekt 60×50 na rolce 60 cm = 0,5 mb). Jednostkę (m², mb albo szt.) wybiera się przy każdym materiale w Ustawieniach zleceń. Można wpisać zużycie dla kilku zaznaczonych zleceń naraz i rozdzielić łączną ilość proporcjonalnie do zamówionych m² albo mb. W Ustawieniach zleceń zużycie jest wyłączone, włączone (wpis dowolny) albo wymagane od wybranego statusu. Raport pokazuje zużycie i odpad dla każdego materiału. Zleceniodawca tego nie widzi.
