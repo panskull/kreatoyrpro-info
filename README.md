@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **21.12.2026 (Zlecenia — PILNE znika po wysłaniu):** gdy zlecenie dostaje status „Wysłane”, oznaczenie PILNE zdejmuje się samo, a w historii zostaje wpis. Działa u drukarni i zleceniodawcy.
 - **21.12.2026 (Zlecenia — wiele załączników naraz):** do zlecenia można dodać za jednym razem kilka ciężkich plików. Panel sam wysyła je po kolei w mniejszych porcjach, w panelu drukarni, zleceniodawcy i w oknie „Przenieś projekt do zleceń”.
 - **19.12.2026 (IdoSell — wygasły certyfikat sklepu):** gdy certyfikat SSL sklepu wygaśnie, numery zamówień dalej dopisują się do projektów. Kreator łączy się wtedy z IdoSell bezpiecznym adresem zapasowym.
 - **18.12.2026 (Szablony — zdjęcia z karty towaru):** zdjęcia kolorów nie trzeba już wgrywać z dysku. Panel pobiera je z kart towarów w IdoSell: pierwsze zdjęcie każdego koloru jednym przyciskiem albo wybrane z miniaturek. Podgląd po prawej zjeżdża razem ze stroną.
