@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **22.12.2026 (Zlecenia — szybsza lista):** lista, kafelki i tabela pokazują małe miniatury zamiast pełnych plików do druku. Przełączanie statusów nie zacina się nawet przy załącznikach po 100 MB. Działa u drukarni i zleceniodawcy.
 - **21.12.2026 (Zlecenia — przycisk „Spakowano”):** przy zleceniu na liście, w kafelkach i w tabeli jedno kliknięcie ustawia status „Gotowe do wysyłki”. Historia zapisuje, kto i kiedy spakował.
 - **21.12.2026 (Zlecenia — PILNE znika po wysłaniu):** gdy zlecenie dostaje status „Wysłane”, oznaczenie PILNE zdejmuje się samo, a w historii zostaje wpis. Działa u drukarni i zleceniodawcy.
 - **21.12.2026 (Zlecenia — wiele załączników naraz):** do zlecenia można dodać za jednym razem kilka ciężkich plików. Panel sam wysyła je po kolei w mniejszych porcjach, w panelu drukarni, zleceniodawcy i w oknie „Przenieś projekt do zleceń”.
