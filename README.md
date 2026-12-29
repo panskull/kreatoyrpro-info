@@ -60,6 +60,7 @@ podpięty pod zamówienie. Usługa działa w modelu SaaS: każdy sklep ma własn
 
 ## Aktualizacje
 
+- **29.12.2026 (WooCommerce — wtyczka 1.1.0):** w koszyku, kasie i zamówieniu widać miniaturkę projektu klienta zamiast zdjęcia produktu. Instalacja jest prosta: plik .zip z panelu wgrywasz w WordPressie. Starszą wersję wystarczy zastąpić nową, ustawienia zostają.
 - **28.12.2026 (IdoSell Apps — numery zamówień):** sklepy z aplikacją z IdoSell Apps widzą numery zamówień przy projektach klientów, tak jak przy zwykłym podłączeniu IdoSell. Abonament opłaca się wyłącznie w IdoSell.
 - **28.12.2026 (Shoper — przycisk zawsze na miejscu):** przycisk „Zaprojektuj” na karcie produktu w Shoperze pokazuje się niezawodnie, także gdy skrypty sklepu ładują się wolniej. Nic nie trzeba zmieniać w sklepie.
 - **22.12.2026 (Zlecenia — szybsza lista):** lista, kafelki i tabela pokazują małe miniatury zamiast pełnych plików do druku. Przełączanie statusów nie zacina się nawet przy załącznikach po 100 MB. Działa u drukarni i zleceniodawcy.
